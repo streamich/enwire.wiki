@@ -1,3 +1,4 @@
 `enwire --help` output.
 
-![image](https://user-images.githubusercontent.com/9773803/47253882-22281f00-d45a-11e8-8932-dd9423f65c7d.png)
+![image](https://user-images.githubusercontent.com/9773803/47254327-55ba7780-d461-11e8-8a7a-d5fe6a4630d4.png)
+
